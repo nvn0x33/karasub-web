@@ -56,5 +56,3 @@ The first run downloads the Whisper speech model (about 500 MB for the small mod
 
 -   It runs locally only and is not hosted. Processing time depends on your CPU and the video length.
 -   Word timing can be off by a second or two inside a sentence. The error does not carry over to the next sentence.
--   The video needs an audio track. A video with no audio cannot be transcribed.
--   `av` is pinned to 18.1.0 in `requirements.txt` because newer versions break faster-whisper's audio decoding.
